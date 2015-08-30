@@ -42,3 +42,7 @@ Since this provides so many sources it is useful to browse them to discover thin
 ```
 
 This will create a unite buffer of just taskwarrior sources and some descriptions for each. You can browse and then open each one.
+
+# Custom Key Bindings #
+
+You can modify the `ftplugin/unite.vim` to add bindings to the unite buffer. However, this will effect _all_ unite buffers. If you want the bindings to only be available in a taskwarrior source then you have to set a profile name when calling unite and check for it.  
